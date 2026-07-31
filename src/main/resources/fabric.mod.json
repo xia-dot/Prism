@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "prism",
+  "version": "${version}",
+  "name": "Prism",
+  "description": "High-performance rendering optimization mod for Minecraft. Reduces draw calls, optimizes chunk rendering, and implements advanced culling.",
+  "authors": ["PrismTeam"],
+  "contact": {},
+  "license": "LGPL-3.0",
+  "icon": "assets/prism/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.prismmod.PrismMod"],
+    "modmenu": ["com.prismmod.client.gui.PrismModMenuIntegration"]
+  },
+  "mixins": ["prism.mixins.json"],
+  "accessWidener": "prism.accesswidener",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "breaks": {
+    "sodium": "*",
+    "optifine": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.github_releases": "https://github.com/prismmod/prism/releases"
+      }
+    }
+  }
+}

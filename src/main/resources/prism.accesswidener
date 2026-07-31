@@ -1,0 +1,4 @@
+accessWidener v2 named
+accessible method net/minecraft/client/render/WorldRenderer renderLayer (Lnet/minecraft/client/render/RenderLayer;DDDLorg/joml/Matrix4f;)V
+accessible method net/minecraft/client/render/chunk/ChunkBuilder$BuiltChunk build ()V
+accessible field net/minecraft/client/render/Frustum frustum Lnet/minecraft/client/render/Frustum$FrustumData;

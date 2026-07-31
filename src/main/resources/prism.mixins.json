@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.prismmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "world.WorldRendererMixin",
+    "world.FrustumMixin",
+    "world.ClientWorldMixin",
+    "render.GameRendererMixin",
+    "entity.EntityRendererMixin",
+    "entity.BlockEntityRenderDispatcherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixins": []
+}

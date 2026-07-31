@@ -1,0 +1,14 @@
+{
+  "key.prism.open_config": "Open Prism Config",
+  "category.prism": "Prism",
+  "prism.options.title": "Prism Rendering Options",
+  "prism.options.batched_rendering": "Batched Rendering",
+  "prism.options.async_chunk_build": "Async Chunk Build",
+  "prism.options.compact_vertex": "Compact Vertex Format",
+  "prism.options.frustum_culling": "Frustum Culling",
+  "prism.options.backface_culling": "Backface Culling",
+  "prism.options.entity_culling": "Entity Culling",
+  "prism.options.block_entity_baking": "Block Entity Baking",
+  "prism.options.fps_overlay": "FPS Overlay",
+  "prism.options.done": "Done"
+}

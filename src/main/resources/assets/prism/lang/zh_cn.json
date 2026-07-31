@@ -1,0 +1,14 @@
+{
+  "key.prism.open_config": "打开 Prism 配置",
+  "category.prism": "Prism",
+  "prism.options.title": "Prism 渲染选项",
+  "prism.options.batched_rendering": "Draw Call 批处理",
+  "prism.options.async_chunk_build": "异步区块构建",
+  "prism.options.compact_vertex": "紧凑顶点格式",
+  "prism.options.frustum_culling": "视锥体剔除",
+  "prism.options.backface_culling": "背面剔除",
+  "prism.options.entity_culling": "实体剔除",
+  "prism.options.block_entity_baking": "方块实体烘焙",
+  "prism.options.fps_overlay": "FPS 覆盖层",
+  "prism.options.done": "完成"
+}
